@@ -1,4 +1,4 @@
-<h2>Referencias científicas sobre la eficacia y seguridad de las vacunas contra el SARS-CoV-2</h2>
+<h2>Listado de publicaciones</h2>
 
 <p>A continuación, se presenta una serie de estudios que analizan la efectividad y seguridad de diversas vacunas contra el SARS-CoV-2, utilizadas a nivel global. Los estudios abarcan desde análisis de cohortes y estudios de casos y controles hasta ensayos clínicos aleatorizados, cubriendo diferentes vacunas y poblaciones.</p>
 
