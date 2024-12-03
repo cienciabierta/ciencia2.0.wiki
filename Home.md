@@ -1,1 +1,1 @@
-Welcome to the ciencia2.0 wiki!
+Las recopilaciones bibliográficas que se articulan en las Wikis fueron realizadas por Patricia Cruzate, Celeste Colombo, Carlos Fontau y Laura Bellini. Además, puedes acceder al libro_ _, para un estudio más extenso sobre la comunicación científica en comunidades antivacunas: 
